@@ -1,0 +1,65 @@
+/* General Styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fc;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 14px;
+}
+
+thead th {
+  background: #34495e;
+  color: #fff;
+  padding: 12px;
+  font-weight: bold;
+}
+
+tbody td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  vertical-align: top;
+  transition: background 0.3s;
+}
+
+tbody td:hover {
+  background: #ecf0f1;
+}
+
+.day {
+  background: #3498db;
+  color: #fff;
+  font-weight: bold;
+  width: 80px;
+}
+
+b {
+  color: #2c3e50;
+}
+
+.footer {
+  text-align: right;
+  font-size: 12px;
+  color: #7f8c8d;
+  margin-top: 15px;
+}
